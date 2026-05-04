@@ -42,6 +42,7 @@ export default function AccountScreen() {
 
 </TouchableOpacity>
 
+<Text></Text>
 
 <View style={{flexDirection:'row',padding:10,bottom:5,left:5,}}>
 

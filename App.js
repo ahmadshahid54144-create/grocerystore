@@ -7,9 +7,8 @@ import StackNavigator from './assets/Navigation/StackNavigator'
 import { CartProvider } from './assets/Navigation/CartContext';
 
 
-
-
 export default function () {
+  
   return (
     
 <CartProvider>
